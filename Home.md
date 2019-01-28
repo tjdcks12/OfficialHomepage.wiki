@@ -2,7 +2,6 @@
 
 ### [1. 개발 환경](https://github.com/tjdcks12/KakaogamesOfficialHomepage/wiki/1.-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)
 
-1-1. 스프링부트 정보 <br>
 1-2. 자바 버전 <br>
 1-3. MySql 버전 <br>
 1-4. 템플릿 언어 <br>
